@@ -1,20 +1,21 @@
-import Image from "next/image";
+"use client";
+import Image from "next/image"; 
 import {
-  SiHtml5,
-  SiCss3,
-  SiJavascript,
-  SiReact,
-  SiNextdotjs,
-  SiTailwindcss,
+    SiHtml5,
+    SiCss3,
+    SiJavascript,
+    SiReact,
+    SiNextdotjs,
+    SiTailwindcss
 } from "react-icons/si";
-
+import Navbar from "./components/Navbar";
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white flex flex-col items-center justify-center px-6 py-12">
       
       {/* FOTO */}
       <Image
-        src="/profile.jpg"
+        src="/owl.png.png"
         alt="Profile"
         width={120}
         height={120}
@@ -46,13 +47,14 @@ export default function Home() {
 
 
       {/* CONTACT */}
-      <h2 className="text-2xl font-semibold mb-3">Contact</h2>
+      <h2 className="text-2xl font-semibold mb-3">Contact Me</h2>
       <p className="text-gray-400 mb-4">Let's build something together!</p>
       <a
         href="mailto:ahmadrozaqi241111056@gmail.com"
         className="px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg font-medium hover:opacity-90 transition"
       >
         Email Me
+        rozaqiahmad8@gmail.com
       </a>
     </main>
   );
